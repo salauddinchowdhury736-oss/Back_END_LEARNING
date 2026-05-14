@@ -1,0 +1,19 @@
+{
+  "name": "conceptual_session_backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+  "dev": "tsx watch ./src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.7.0"
+  },
+  "dependencies": {
+    "tsx": "^4.21.0"
+  }
+}

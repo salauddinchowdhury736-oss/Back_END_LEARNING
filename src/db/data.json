@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "customer": "Rahim Uddin",
+    "quantity": 2,
+    "food": "Burger",
+    "price": 450
+  },
+  {
+    "id": 2,
+    "customer": "Nusrat Jahan",
+    "quantity": 1,
+    "food": "Pizza",
+    "price": 700
+  },
+  {
+    "id": 3,
+    "customer": "Tanvir Hasan",
+    "quantity": 3,
+    "food": "Fried Rice",
+    "price": 900
+  },
+  {
+    "id": 4,
+    "customer": "Sadia Akter",
+    "quantity": 2,
+    "food": "Chicken BBQ",
+    "price": 650
+  },
+  {
+    "id": 5,
+    "customer": "Mehedi Islam",
+    "quantity": 4,
+    "food": "Pasta",
+    "price": 1200
+  },
+  {
+    "id": 6,
+    "customer": "Farzana Yasmin",
+    "quantity": 1,
+    "food": "Sandwich",
+    "price": 300
+  },
+  {
+    "id": 7,
+    "customer": "Shakib Ahmed",
+    "quantity": 5,
+    "food": "Biriyani",
+    "price": 1500
+  },
+  {
+    "id": 8,
+    "customer": "Tania Sultana",
+    "quantity": 2,
+    "food": "Noodles",
+    "price": 500
+  },
+  {
+    "id": 9,
+    "customer": "Arif Hossain",
+    "quantity": 3,
+    "food": "Kacchi",
+    "price": 1350
+  },
+  {
+    "id": 10,
+    "customer": "Mim Chowdhury",
+    "quantity": 1,
+    "food": "Coffee",
+    "price": 200
+  }
+]
